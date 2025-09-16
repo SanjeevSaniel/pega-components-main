@@ -1,0 +1,3 @@
+[submodule "components/insurance-comparator"]
+	path = components/insurance-comparator
+	url = https://github.com/SanjeevSaniel/insurance-comparator.git
